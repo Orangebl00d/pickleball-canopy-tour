@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex, nofollow">
+<meta name="theme-color" content="#101a16">
+<meta name="description" content="Explore a visual concept for the courts at The Club at Admirals Cove.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="The Club at Admirals Cove | PICKLETILE">
+<meta property="og:description" content="Explore the courts, glass and canopy in an interactive visual concept.">
+<meta property="og:url" content="https://orangebl00d.github.io/pickleball-canopy-tour/admirals-cove-experience/">
+<meta property="og:image" content="https://orangebl00d.github.io/pickleball-canopy-tour/admirals-cove-experience/images/members.jpg">
+<title>The Club at Admirals Cove | PICKLETILE</title>
+<link rel="stylesheet" href="tour.css">
+<script defer src="tour.js"></script>
+</head>
+<body>
+<main class="experience" id="experience">
+  <div class="stage" id="stage" aria-label="Project visualization">
+    <img id="background" class="backdrop" src="./images/members.jpg" alt="">
+    <img id="heroImage" class="image" fetchpriority="high" src="./images/members.jpg" alt="A golden-hour view along the walkway between the courts">
+    <div class="compare-layer" id="compareLayer" hidden>
+      <img id="glassImage" class="image" alt="">
+      <div class="fence-clip" id="fenceClip"><img id="fenceImage" class="image" alt=""></div>
+      <div class="split-line" id="splitLine"><span aria-hidden="true">↔</span></div>
+      <span class="compare-tag left">Chain link + windscreen</span><span class="compare-tag right">PICKLEGLASS</span>
+      <label class="sr-only" for="compareRange">Move the comparison between chain link and PICKLEGLASS</label>
+      <input type="range" id="compareRange" min="0" max="100" value="50" aria-label="Move comparison between chain link and PICKLEGLASS">
+    </div>
+    <div class="screen-shade" aria-hidden="true"></div>
+  </div>
+  <header class="topbar">
+    <a href="./" class="brand" aria-label="PICKLETILE, back to first view">PICKLETILE<sup>™</sup></a>
+    <span class="top-divider" aria-hidden="true"></span>
+    <div class="top-project">THE CLUB AT <strong>ADMIRALS COVE</strong></div>
+    <nav class="top-actions" aria-label="Explore the project">
+      <a href="./shade.html" id="shadeLink" class="top-link"><span class="sun-icon" aria-hidden="true">☼</span> SUN &amp; SHADE <span aria-hidden="true">↗</span></a>
+      <a href="../" class="top-link tour-link" target="_blank" rel="noopener">EXPLORE 3D <span aria-hidden="true">↗</span></a>
+    </nav>
+  </header>
+  <div class="story" id="story">
+    <p class="kicker"><span></span> JUPITER, FLORIDA <b>/</b> RACQUET CENTER</p>
+    <h1 id="title">The walk to the courts.</h1>
+    <p class="description" id="description">The glass keeps the games on both sides of the path in view.</p>
+    <p class="illustrative">Illustrative concept with AI-generated imagery</p>
+  </div>
+  <div class="controls">
+    <div class="control-left">
+      <button class="circle-button" id="previous" aria-label="Previous view">←</button>
+      <button class="play-button" id="play" aria-pressed="false"><span class="play-icon" id="playIcon" aria-hidden="true">▶</span><span id="playLabel">Play the tour</span></button>
+      <button class="circle-button" id="next" aria-label="Next view">→</button>
+      <span class="view-number" id="viewNumber">01 <span>/</span> 07</span>
+    </div>
+    <div class="control-right">
+      <button class="compare-button" id="compare" aria-label="Compare glass with chain link and windscreen" aria-pressed="false"><span class="compare-icon" aria-hidden="true">◧</span> <span id="compareLabel">Compare glass &amp; fence</span><span id="shortCompare" aria-hidden="true">Compare</span></button>
+      <button class="present-button" id="present" aria-pressed="false" aria-label="Enter presentation mode"><svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M9 3H3v6m12-6h6v6M3 15v6h6m12-6v6h-6"/></svg> <span id="presentLabel">Present</span></button>
+    </div>
+  </div>
+  <nav class="filmstrip" id="filmstrip" aria-label="Views of the project"></nav>
+  <div class="compare-help" id="compareHelp" hidden>Drag the divider to compare sightlines</div>
+</main>
+</body>
+</html>
